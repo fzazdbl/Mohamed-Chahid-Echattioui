@@ -8,27 +8,28 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio%20BTS-sio.btssio.net-1a1a2e?style=flat-square&logo=firefox&logoColor=white)](http://sio.btssio.net/mohamed.chahidechatt/)
 [![GitHub](https://img.shields.io/badge/GitHub-fzazdbl-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fzazdbl)
 
-</div>
-
----
-
 ### 🧑‍💻 Qui suis-je ?
 
 Étudiant en **BTS SIO option SISR** au Lycée Marc Bloch (Sérignan), passionné par la **cybersécurité**, les **réseaux** et l'**administration système**. Je construis des outils en Python, je monte des labs de pentest, et j'apprends chaque jour à sécuriser ce que d'autres essaient de casser.
 
-```
-🔐 Cybersécurité    ████████████████████░░   85%
-🌐 Réseaux (CCNA)   ████████████████░░░░░░   70%
-🐍 Python           ████████████████████░░   85%
-🖥️ Windows Server   ███████████████░░░░░░░   65%
-🐧 Linux            ████████████████░░░░░░   70%
-```
-
----
-
-### 🛠️ Stack technique
-
 <div align="center">
+
+🔐 Cybersécurité
+![85%](https://img.shields.io/badge/-%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%91-0d1117?style=flat-square&labelColor=0d1117)
+
+🌐 Réseaux (CCNA)
+![70%](https://img.shields.io/badge/-%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%91%E2%96%91-0d1117?style=flat-square&labelColor=0d1117)
+
+🐍 Python
+![85%](https://img.shields.io/badge/-%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%91-0d1117?style=flat-square&labelColor=0d1117)
+
+🖥️ Windows Server
+![65%](https://img.shields.io/badge/-%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%91%E2%96%91%E2%96%91-0d1117?style=flat-square&labelColor=0d1117)
+
+🐧 Linux
+![70%](https://img.shields.io/badge/-%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%91%E2%96%91-0d1117?style=flat-square&labelColor=0d1117)
+
+</div>
 
 **Réseaux & Infra**
 
